@@ -1,0 +1,4 @@
+metal,IP_vertical,IP_adiabatic,EA_vertical,EA_adiabatic,E_fund_vertical,KS_gap,E1,E_b,lambda_plus,lambda_plus_ion,lambda_plus_neutral,lambda_minus,lambda_minus_ion,lambda_minus_neutral
+Be,8.0224,7.9848,2.3237,2.3539,5.6986,4.9023,2.4511,3.2475,0.2247,0.0376,0.1871,0.1726,0.0302,0.1425
+Mg,6.6632,6.6632,2.3262,2.3031,4.3370,3.2874,0.8276,3.5093,0.0000,0.0000,0.0000,0.1866,-0.0231,0.2097
+Ca,5.9808,6.0179,2.5679,2.5614,3.4129,2.6514,0.5285,2.8844,0.2433,-0.0371,0.2804,0.1984,-0.0064,0.2048
