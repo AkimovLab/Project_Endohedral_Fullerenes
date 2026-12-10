@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Spin and charge control the metal position in Be@C60, Mg@C60, and Ca@C60 endohedral metallofullerenes: data and scripts"
+message: "If you use this data, please cite it using the metadata from this file."
+type: dataset
+authors:
+  - family-names: Yasin
+    given-names: Kosar
+    email: kosaryas@buffalo.edu
+    affiliation: University at Buffalo, State University of New York
+    orcid: 0000-0003-4261-4388
+  - family-names: Akimov
+    given-names: Alexey V.
+    affiliation: University at Buffalo, State University of New York
+repository-code: https://github.com/AkimovLab/Project_Endohedral_Fullerenes
+repository: https://github.com/AkimovLab/Project_Endohedral_Fullerenes
+abstract: "Input and output files of CP2K calculations on Be@C60, Mg@C60, and Ca@C60 in 18 charge and spin forms
+  (neutral singlet and triplet, cation and anion doublet and quartet): PBE and CAM-B3LYP geometry optimizations,
+  single-point energies of every form at every optimized geometry, and TD-DFT excited states, together with the
+  Python scripts that produce the figures and tables of the associated paper."
+keywords:
+  - endohedral metallofullerenes
+  - C60
+  - spin state
+  - metal-cage charge transfer
+  - TD-DFT
+  - CAM-B3LYP
+  - CP2K
+license: CC0-1.0
+version: 1.0.0
