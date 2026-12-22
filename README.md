@@ -3,7 +3,7 @@
 X@C60 with X = Be, Ca, Mg; only stability, and electronic structure properties are studied, not dynamics
 
 This repository contains the input and output files of the study
-**"Spin and Charge Control the Metal Position in Be@C₆₀, Mg@C₆₀, and Ca@C₆₀ Endohedral Metallofullerenes"**
+**"Ground and Excited State Properties of Neutral, Cationic, and Anionic forms of Be@C60, Mg@C60, and Ca@C60 Endohedral Metallofullerenes"**
 (K. Yasin and A. V. Akimov), and the Python scripts that rebuild the tables of the paper from these outputs.
 
 Each metal is studied in 6 charge and spin forms, 18 forms in total:
