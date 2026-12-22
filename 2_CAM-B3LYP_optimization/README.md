@@ -21,7 +21,7 @@ that restarts from them (`EXT_RESTART`) needs them to be made again.
 ## Notes
 
 * **Mg cation doublet (`MgC60_q1_m2`) has no folder here.** Its optimization could not be completed because its
-  analytic forces are inconsistent with its energy (paper, Section 3.4). The form is taken at the neutral-singlet
+  analytic forces are inconsistent with its energy (paper, Table 3; Supporting Information, Section S1). The form is taken at the neutral-singlet
   geometry R₀; the optimization attempts are in `4_convergence_tests/mg_c60/cation_doublet`.
 * **Mg anion doublet (`MgC60_q-1_m2`)**: this optimization needed several restarts. `opt.inp`/`opt.log` is the
   final, converged run; it starts from `start_restart.xyz`, the last geometry of the previous attempt, and was

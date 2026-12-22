@@ -29,5 +29,5 @@ To unpack the data, use:
 
 Earlier attempts of an optimization, restart and Hessian files are not included.
 
-The PBE energies of Table 1 are the lower of the two starts of each form. They and the metal offsets of
-Figures 1 and 3 are written by `6_analysis/scripts/make_tables.py` to `6_analysis/data/optimizations.csv`.
+The PBE energies of Table 1 are the lower of the two starts of each form. They and the energies and metal offsets
+behind Figures 1, S1, S2 and S7 are written by `6_analysis/scripts/make_tables.py` to `6_analysis/data/optimizations.csv`.

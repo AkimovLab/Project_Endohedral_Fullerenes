@@ -3,7 +3,8 @@
 For each of the 18 forms, at its CAM-B3LYP structure of step 2, a ground-state calculation is followed by a TD-DFT
 calculation of 100 excited states (Tamm–Dancoff approximation, CAM-B3LYP with ADMM, 400 Ry, CP2K 2025.2), with the
 natural transition orbital (NTO) analysis and the projected densities of states. 18 × 100 = 1800 states in total.
-These outputs are behind Figures 8–11 and the KS gap and lowest excitation of Table 3.
+These outputs are behind Figures 7 and 8, Figures S6 and S8 (orbital energies and projected densities of states),
+and the KS gap and lowest excitation of Table 3.
 
 To unpack the data, use:
 

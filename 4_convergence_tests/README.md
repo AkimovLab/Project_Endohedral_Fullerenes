@@ -5,7 +5,7 @@ To unpack the data, use:
     tar -xf mg_c60.tar.bz2
     tar -xf be_c60.tar.bz2
 
-## `mg_c60/cutoff_test`: plane-wave cutoff for Mg (paper, Section 2 and SI)
+## `mg_c60/cutoff_test`: plane-wave cutoff for Mg (paper, Section 2.4; Supporting Information, Table S1)
 
 * `MgC60_q1_m2/v24_<cutoff>`, `v25_<cutoff>`: cation doublet single points at 400, 600 and 800 Ry with CP2K 2024.1
   (`v24`) and 2025.2 (`v25`); both versions give the same energies.
@@ -17,7 +17,7 @@ To unpack the data, use:
 
 Each test folder has `geom.xyz`, `sp.inp`, `sp.log` and `run.slurm`.
 
-## `mg_c60/cation_doublet`: optimization attempts of the Mg cation doublet (paper, Section 3.4)
+## `mg_c60/cation_doublet`: optimization attempts of the Mg cation doublet (paper, Table 3; Supporting Information, Section S1)
 
 | folder | what it is |
 |---|---|
