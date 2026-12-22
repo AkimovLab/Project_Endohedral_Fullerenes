@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Spin and charge control the metal position in Be@C60, Mg@C60, and Ca@C60 endohedral metallofullerenes: data and scripts"
+title: "Ground and Excited State Properties of Neutral, Cationic, and Anionic forms of Be@C60, Mg@C60, and Ca@C60 Endohedral Metallofullerenes: data and scripts"
 message: "If you use this data, please cite it using the metadata from this file."
 type: dataset
 authors:
@@ -10,7 +10,9 @@ authors:
     orcid: 0000-0003-4261-4388
   - family-names: Akimov
     given-names: Alexey V.
+    email: alexeyak@buffalo.edu
     affiliation: University at Buffalo, State University of New York
+    orcid: 0000-0002-7815-3731
 repository-code: https://github.com/AkimovLab/Project_Endohedral_Fullerenes
 repository: https://github.com/AkimovLab/Project_Endohedral_Fullerenes
 abstract: "Input and output files of CP2K calculations on Be@C60, Mg@C60, and Ca@C60 in 18 charge and spin forms
